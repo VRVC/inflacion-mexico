@@ -16,3 +16,7 @@ INPC mensual (fuente: INEGI), descargado del SIE de Banxico.
 - "SP74630": "no_subyacente"
 - "SP56337": "agropecuarios"
 - "SP74631": "energeticos_tarifas"
+## Limitaciones
+Es una aproximación. No ajusta por cambios en precios relativos ni por el 
+encadenamiento de índices, y antes de agosto de 2018 regían otros ponderadores. 
+El residuo muestra cuánto se aleja la suma del dato oficial.
